@@ -10,7 +10,7 @@
      --body-font-family: "DM Sans";
      --headline-font-size: 64px;
      --sub-headline-font-size: 35px;
-     --body-font-size: 16px;
+     --body-font-size: 18px;
      --eyebrow-font-size: 15px;
 
      --cta-bg-color: var(--primary-color);
@@ -39,9 +39,17 @@ body {
      padding: 0px;
      margin: 0px;
 }
+body::-webkit-scrollbar {
+     display: none;
+}
 
 body.off-scroll {
      overflow-y: hidden;
+}
+
+.desktop-disappear {
+     opacity: 0;
+     visibility: hidden;
 }
 
 .eyebrow {
@@ -314,15 +322,155 @@ ul .cta {
      font-size: 20px;
      padding: var(--space-lg) var(--space-xl);
      margin-bottom: var(--space-xxxl);
-     border-radius: 0px;
-     border-radius: 5px;
 }
 
+.about {
+     width: 80%;
+     margin: 0 auto;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     padding: var(--space-xl) 0px
+}
+
+.about .headline {
+     text-align: center;
+}
+
+.about-container {
+     display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     gap: var(--space-xxxl);
+     margin-top: var(--space-xxl);
+}
+
+.about-content .body-text {
+     text-indent: 50px;
+     text-align: justify;
+}
+
+.about-content, .service-content {
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: flex-start;
+}
+
+.about-content .cta {
+     margin-top: var(--space-xl);
+}
+
+.about-container .about-img {
+     width: 100%;
+     height: 450px;
+     background: url(imgs/about/aboutmockup.avif);
+     background-size: cover;
+     border-radius: 10px;
+}
+.services {
+     margin-top: var(--space-xxxl);
+     display: grid;
+     grid-template-columns: repeat(2, 1fr);
+}
+.services-title {
+}
+
+.services .headline {
+     text-align: left;
+}
+
+.services-title {
+     padding: var(--space-lg);
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: flex-start;
+}
+
+.services-title .body-text {
+     width: 60%;
+     margin-bottom: var(--space-xl);
+}
+
+.services-container {
+     flex-direction: column;
+     background: #fdfdfd;
+     border: 1px solid var(--border-color);
+     border-radius: 20px;
+     box-shadow: 20px 20px 15px var(--border-color);
+}
+
+.service-card {
+     width: 100%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     gap: var(--space-xxs);
+     border-bottom: 1px solid var(--border-color);
+     padding: var(--space-sm) var(--space-md);
+}
+.service-card .body-text {
+     margin-top: var(--space-xs);
+     color: var(--ink-color);
+     opacity: 1;
+}
+
+.service-card .cta-secondary {
+     color: var(--ink-color);
+     opacity: 0.8;
+     background: none;
+     border: none;
+     padding: 0px var(--space-xs);
+}
+
+/*faq*/
+.faq {
+     width: 50%;
+     margin: 0 auto;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: flex-start;
+     padding: var(--space-xxxl) 0px;
+}
+
+.faq .headline {
+     text-align: center;
+}
+
+.faq-container {
+     width: 100%;
+     margin-top: var(--space-lg);
+}
+.faq .sub-headline {
+     font-size: 25px;
+}
+
+details {
+     width: 100%;
+     background: var(--cta-secondary-bg-color);
+     padding: var(--space-md);
+     border: 1px solid var(--border-color);
+}
+
+details .body-text {
+     margin-top: var(--space-sm);
+}
+
+details summary {
+     display: flex;
+     justify-content: space-between;
+
+}
 
 @media (max-width: 1000px) {
      :root {
           --body-font-size: 20px;
           --header-height: 100px;
+     }
+     .desktop-disappear {
+          visibility: visible;
+          opacity: 1;
      }
      .header {
           position: fixed;
@@ -457,6 +605,62 @@ ul .cta {
      }
      .work-gallery-grid::after {
           height: 200px;
+     }
+
+     .about {
+          width: 90%;
+     }
+     .about-container {
+          display: flex;
+          flex-direction: column;
+          gap: var(--space-lg);
+          width: 100%;
+          margin-top: var(--space-xs);
+     }
+     .about-img {
+          width: 100%;
+     }
+     .about-content .body-text {
+          text-indent: 0px;
+     }
+     .about-content .cta {
+          margin-top: var(--space-md);
+     }
+     .about-content {
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+     }
+
+     .services {
+          grid-template-columns: 1fr;
+          width: 90%;
+          padding: 0px;
+          margin-top: var(--space-xxxl);
+     }
+
+     .services-container {
+          margin-top: var(--space-xl);
+     }
+
+     .services-title {
+          padding: 0px;
+     }
+     .services-title .body-text {
+          width: 100%;
+     }
+     .faq {
+          width: 90%;
+          margin: 0 auto;
+          padding: var(--space-xxl) 0px;
+     }
+     .faq .sub-headline {
+          font-size: 23px;;
+     }
+     .work-card .body-text {
+          font-size: 14px;
+          opacity: 1;
      }
 }
 
