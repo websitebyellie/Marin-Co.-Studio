@@ -320,7 +320,6 @@ ul .cta {
 }
 .gallery .cta {
      font-size: 20px;
-     padding: var(--space-lg) var(--space-xl);
      margin-bottom: var(--space-xxxl);
 }
 
@@ -397,7 +396,7 @@ ul .cta {
      background: #fdfdfd;
      border: 1px solid var(--border-color);
      border-radius: 20px;
-     box-shadow: 20px 20px 15px var(--border-color);
+     box-shadow: 10px 15px 10px rgba(0,0,0,0.1);
 }
 
 .service-card {
@@ -424,18 +423,26 @@ ul .cta {
 }
 
 /*faq*/
+.form-faq-wrapper {
+     width: 80%;
+     display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     margin: 0 auto;
+     gap: var(--space-xxl);
+}
 .faq {
-     width: 50%;
+     width: 100%;
      margin: 0 auto;
      display: flex;
      flex-direction: column;
      align-items: center;
      justify-content: flex-start;
-     padding: var(--space-xxxl) 0px;
+     padding: var(--space-xl) 0px;
 }
 
 .faq .headline {
      text-align: center;
+     font-size: 45px;
 }
 
 .faq-container {
@@ -445,6 +452,7 @@ ul .cta {
 .faq .sub-headline {
      font-size: 25px;
 }
+
 
 details {
      width: 100%;
@@ -460,8 +468,67 @@ details .body-text {
 details summary {
      display: flex;
      justify-content: space-between;
-
 }
+.faq .closing {
+     width: 70%;
+     text-align: center;
+}
+
+.form {
+     width: 100%;;
+     margin: 0 auto;
+     padding: var(--space-xl) 0px;
+}
+.form .headline {
+     text-align: center;
+     font-size: 45px;
+}
+
+.form-container {
+     width: 100%;
+     display: flex;
+     flex-direction: column;
+}
+.form label {
+     margin-top: var(--space-sm);
+     margin-bottom: var(--space-xs);
+}
+.form input, .form textarea {
+     width: 100%;
+     padding: var(--space-md);
+     border-radius: 10px;
+     border: 1px solid rgba(0,0,0,0.4);
+     background: var(--border-color);
+}
+.form textarea {
+     height: 200px;
+}
+.form .cta {
+     margin-top: var(--space-lg);;
+     padding: var(--space-lg);
+}
+
+.footer {
+     margin-top: var(--space-xxl);
+     margin: 0 auto;
+     display: flex;
+     flex-direction: column;
+     gap: var(--space-lg);
+     padding: var(--space-xxl) 0px;
+     width: 60%;
+}
+.footer .copyright {
+     width: 100%;
+}
+.copyright .copyright-img {
+     width: 100%;
+}
+.footer-container {
+     display: flex;
+     justify-content: space-between;
+     width: 100%;
+}
+
 
 @media (max-width: 1000px) {
      :root {
@@ -588,7 +655,6 @@ details summary {
      }
      .gallery .cta {
           font-size: 15px;
-          padding: var(--space-lg) var(--space-xl);
           margin-bottom: var(--space-xxxl);
           
      }
@@ -599,8 +665,8 @@ details summary {
           display: none;
      }
      .gallery .headline {
-          font-size: 48px;
-          line-height: 56px;
+          font-size: 40px;
+          line-height: 45px;
           letter-spacing: -1px;
      }
      .work-gallery-grid::after {
@@ -609,6 +675,10 @@ details summary {
 
      .about {
           width: 90%;
+     }
+     .about .headline {
+          font-size: 40px;
+          line-height: 45px;
      }
      .about-container {
           display: flex;
@@ -650,10 +720,20 @@ details summary {
      .services-title .body-text {
           width: 100%;
      }
+     .form-faq-wrapper {
+          display: flex;
+          flex-direction: column;
+          gap: var(--space-lg);
+          width: 100%;
+     }
      .faq {
           width: 90%;
           margin: 0 auto;
-          padding: var(--space-xxl) 0px;
+          padding: var(--space-xl) 0px;
+     }
+     .faq .headline {
+          font-size: 40px;
+          line-height: 45px;
      }
      .faq .sub-headline {
           font-size: 23px;;
@@ -661,6 +741,22 @@ details summary {
      .work-card .body-text {
           font-size: 14px;
           opacity: 1;
+     }
+     .form .headline {
+          font-size: 40px;
+     }
+     .form {
+          width: 90%;
+          margin-top: var(--space-lg);
+     }
+
+     .footer {
+          width: 90%;
+     }
+     .footer-container .body-text {
+          width: 100%;
+          text-align: left;
+          padding: var(--space-sm);
      }
 }
 
